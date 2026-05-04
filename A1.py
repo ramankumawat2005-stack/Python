@@ -1,0 +1,23 @@
+a1 = 90
+a2 = 75
+
+print("Average of a1 and a2 is: ", (a1 + a2) / 2)
+print("Difference of a1 and a2 is: ", a1 - a2)
+print("Product of a1 and a2 is: ", a1 * a2)
+print("Quotient of a1 and a2 is: ", a1 / a2)
+print("Remainder of a1 and a2 is: ", a1 % a2)
+print("a1 raised to the power of a2 is: ", a1 ** a2)
+print("Integer division of a1 by a2 is: ", a1 // a2)
+print("a1 is greater than a2: ", a1 > a2)
+print("a1 is less than a2: ", a1 < a2)
+print("a1 is equal to a2: ", a1 == a2)
+print("a1 is not equal to a2: ", a1 != a2)
+print("a1 is greater than or equal to a2: ", a1 >= a2)
+print("a1 is less than or equal to a2: ", a1 <= a2)
+print("a1 is even: ", a1 % 2 == 0)
+print("a2 is even: ", a2 % 2 == 0)
+print("a1 is odd: ", a1 % 2 != 0)
+print("a2 is odd: ", a2 % 2 != 0) 
+print("a1 is a multiple of a2: ", a1 % a2 == 0)
+print("a2 is a multiple of a1: ", a2 % a1 == 0)
+print("a1 is a factor of a2: ", a2 % a1 == 0)
